@@ -3,7 +3,7 @@ message: "If you use this data, please cite it as below."
 authors:
 - family-names: "Geri"
   given-names: "Christoph"
-title: "Optimizing Quantum Repeater Networks with Tensor Networks"
+title: "Optimizing Quantum Communication Networks with Tensor Networks"
 version: 1.0.0
 date-released: 2026-12-18
 url: "https://github.com/christophgeri/Optimizing-Quantum-Communication-Networks-with-Tensor-Networks.git"
